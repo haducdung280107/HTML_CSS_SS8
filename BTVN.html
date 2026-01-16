@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nha Khoa Uy Tín</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fffdf0;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        header h1 {
+            color: #5d3a1a;
+            font-size: 32px;
+            margin: 0;
+        }
+
+        header p {
+            color: #7a5c3d;
+            font-style: italic;
+            margin: 5px 0;
+        }
+
+        nav {
+            background-color: #f7d8b5;
+            padding: 15px 0;
+            text-align: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #5d3a1a;
+            font-weight: bold;
+            margin: 0 20px;
+        }
+
+       
+        .banner-container {
+            position: relative; 
+            width: 100%;
+            height: 450px;
+            overflow: hidden;
+        }
+
+        .banner-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .overlay-box {
+            position: absolute;
+            top: 50%; 
+            right: 5%; 
+            transform: translateY(-50%);
+            background-color: rgba(255, 255, 255, 0.9);
+            padding: 30px;
+            border-radius: 15px;
+            max-width: 350px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+
+        .overlay-box h2 {
+            color: #5d3a1a;
+            margin: 0 0 10px 0;
+            font-size: 24px;
+        }
+
+        .overlay-box p {
+            color: #444;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        .doctors-section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .section-title {
+            color: #5d3a1a;
+            font-size: 28px;
+            margin-bottom: 40px;
+            text-transform: uppercase;
+        }
+
+        .doctor-grid {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .doctor-card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            width: 250px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .commitment-section {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .commitment-list {
+            list-style: none;
+            padding: 0;
+            display: inline-block;
+            text-align: left;
+        }
+
+        .commitment-list li {
+            color: #5d3a1a;
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            background-color: #7a3e1d;
+            color: #ffffff;
+            text-align: center;
+            padding: 30px 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Đội Ngũ Bác Sĩ Nha Khoa</h1>
+        <p>Chuyên môn cao – Tận tâm – Uy tín hàng đầu</p>
+    </header>
+
+    <nav>
+        <a href="#">Trang chủ</a>
+        <a href="#">Giới thiệu</a>
+        <a href="#">Bác sĩ</a>
+    </nav>
+
+    <section class="banner-container">
+        <img src="unnamed.jpg" alt="Phòng khám nha khoa" class="banner-image">
+        <div class="overlay-box">
+            <h2>Nơi gửi trọn niềm tin nụ cười</h2>
+            <p>Phòng khám quy tụ đội ngũ bác sĩ nha khoa giàu kinh nghiệm, áp dụng công nghệ hiện đại trong điều trị.</p>
+        </div>
+    </section>
+
+    <section class="doctors-section">
+        <h2 class="section-title">Đội ngũ bác sĩ</h2>
+        <div class="doctor-grid">
+            <div class="doctor-card">
+                <h3>BS. Nguyễn Văn A</h3>
+                <p>Chuyên khoa Răng Hàm Mặt</p>
+            </div>
+            <div class="doctor-card">
+                <h3>BS. Trần Thị B</h3>
+                <p>Chuyên chỉnh nha</p>
+            </div>
+            <div class="doctor-card">
+                <h3>BS. Lê Văn C</h3>
+                <p>Nha khoa trẻ em</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="commitment-section" style="background-color: #fffdf0;">
+        <h2 style="color: #5d3a1a;">Uy tín & cam kết</h2>
+        <ul class="commitment-list">
+            <li>✔ Bác sĩ có chứng chỉ hành nghề</li>
+            <li>✔ Thiết bị hiện đại</li>
+            <li>✔ Hơn 10.000 khách hàng tin tưởng</li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>© 2026 Trung tâm Nha khoa uy tín</p>
+        <p>Hotline: 0900 111 222</p>
+    </footer>
+
+</body>
+</html>
